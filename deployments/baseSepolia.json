@@ -1,0 +1,10 @@
+{
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "contractAddress": "0xE7aA5f1a2e34634CAc51f0Fb310015A075E24023",
+  "usdcAddress": "0x98fbf25248ca37c195b3fd68f178b2920b1e1ed1",
+  "deploymentBlock": "37708567",
+  "deploymentHash": "0xa65d9674fbe1d6c7f42150bc8c850ae5589321d7041a791ab481894e049422c6",
+  "timestamp": 0,
+  "deployedAt": "1970-01-01T00:00:00.000Z"
+}
